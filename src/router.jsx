@@ -1,9 +1,9 @@
 import { createBrowserRouter } from "react-router-dom";
-import MainLayout from "./Layout/MainLayout";
-import Home from "./Page/Home/Home";
-import Cart from "./Page/Cart/Cart";
-import Login from "./Page/auth/login/Login";
-import Register from "./Page/auth/register/register";
+import MainLayout from "./Layout/MainLayout.jsx";
+import Home from "./Page/Home/Home.jsx";
+import Cart from "./Page/Cart/Cart.jsx";
+import Login from "./Page/auth/login/Login.jsx";
+import Register from "./Page/auth/Register/Register.jsx";
 
 const router = createBrowserRouter([
   {
